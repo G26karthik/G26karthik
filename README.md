@@ -13,7 +13,7 @@
   <a href="https://github.com/G26karthik/ghost-data-still-exists"><img src="https://img.shields.io/badge/HackerRank_Orchestrate_Oct_'26-1st_of_4%2C650-2a78d6?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank Orchestrate October 2026: 1st of 4,650"></a>
   <a href="https://github.com/G26karthik/bizmatch-amazon-ml-2026"><img src="https://img.shields.io/badge/Amazon_ML_Challenge_'26-38th_of_32%2C000%2B_teams-FF9900?style=for-the-badge" alt="Amazon ML Challenge 2026: 38th of 32,000+ teams"></a>
   <br>
-  <a href="https://g26karthik.dev/open-source/"><img src="https://img.shields.io/badge/Open_source-80_contributions-238636?style=for-the-badge&logo=github&logoColor=white" alt="80 open-source contributions: 76 merged pull requests and 4 credited fixes"></a>
+  <a href="https://g26karthik.dev/open-source/"><img src="https://img.shields.io/badge/Open_source-92_contributions-238636?style=for-the-badge&logo=github&logoColor=white" alt="92 open-source contributions: 88 merged pull requests and 4 credited fixes"></a>
   <a href="https://g26karthik.dev/achievements/#certifications"><img src="https://img.shields.io/badge/Microsoft_Certified-Azure_AI_Apps_%26_Agents-0078D4?style=for-the-badge" alt="Microsoft Certified: Azure AI Apps and Agents Developer Associate"></a>
 </p>
 
@@ -90,7 +90,7 @@ To feed it, I screened 36,000+ papers from seven venues down to 380+ that can be
 
 ## Open source
 
-I have 76 pull requests merged into 50 projects I don't own, plus 4 fixes that maintainers landed themselves and credited to me. Most are bug fixes that come with a regression test. A few of them:
+I have 88 pull requests merged into 58 projects I don't own, plus 4 fixes that maintainers landed themselves and credited to me. Most are bug fixes that come with a regression test. A few of them:
 
 - [PyTorch](https://github.com/pytorch/pytorch/pull/199953): SGD now rejects a NaN learning rate, momentum or weight decay instead of training on NaN.
 - [Sentence Transformers](https://github.com/huggingface/sentence-transformers/pull/4223): GISTEmbedLoss now follows the same objective on several GPUs as on one.
