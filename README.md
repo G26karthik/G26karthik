@@ -10,7 +10,7 @@ Right now I'm building AI knowledge assistants for venture capital firms, and re
 
 ## Built at work
 
-**Auction predictor, Hecta Proptech.** Banks publish notices for property auctions, and not all of them end in one. My model picks out the ones likely to go ahead, so the team checks 80% fewer by hand. It is live on the company's website with two more models I trained. I also built the AI part of their web scraper: when it meets a site it has no script for, it writes the setup itself.
+**Auction predictor, Hecta Proptech.** Banks announce property auctions, and not all of them happen. My model picks out the ones likely to go ahead, so the team checks 80% fewer by hand. It is live on the company's website with two more models I trained. I also built the AI part of their web scraper: when it meets a site it has no script for, it writes the setup itself.
 
 **Research checker, RamanIQ.** Reviewers rarely have time to run a paper's experiments again. I built a system where AI agents read the paper, run a test for each main claim and write a two-page report. Every verdict links to the run behind it, and a person makes the final call.
 
@@ -18,7 +18,7 @@ Right now I'm building AI knowledge assistants for venture capital firms, and re
 
 [More about this work](https://g26karthik.dev/experience/)
 
-## Built on my own
+## Projects
 
 **[Ghost Data](https://github.com/G26karthik/ghost-data-still-exists).** An AI agent that finds the copies of your data that a company, an employee or a coding agent forgot to delete, and works out how to remove them safely. It won HackerRank Orchestrate, an international hackathon for AI agents.
 
